@@ -17,6 +17,6 @@ services:
       - "8765:8765"
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/state', timeout=5)"]
-      interval: 60s
+      interval: 5m
       timeout: 10s
       retries: 3

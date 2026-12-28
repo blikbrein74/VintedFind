@@ -164,7 +164,7 @@ docker compose restart   # or restart `python3 server.py`
 ## Configuration
 
 Most settings live in the dashboard's **Alerts** tab:
-- how often to check (30 s to 5 min)
+- how often to check (30 s to 15 min; longer uses less CPU, but broad searches may miss listings)
 - whether to ignore promoted ("bumped") listings
 - the ntfy topic and server (you can use a [self-hosted ntfy](https://docs.ntfy.sh/install/))
 
